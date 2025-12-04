@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>SL Fixture Co. | Custom Cabinets & Storage Solutions</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="SL Fixture Co. offers full-service custom cabinets, closets, kitchens, and storage solutions in Decatur, Champaign, Springfield, and Bloomington, Illinois." />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --accent-color: #d3a86b;
+            --accent-soft: rgba(211, 168, 107, 0.14);
+            --light-bg: #f4f5f7;
+        }
+
+        * {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+                sans-serif;
+            background-color: #ffffff;
+            color: #111827;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* ============================
+   NAVBAR – Modern Glass Style
+============================ */
+
+.main-nav {
+    padding: 0.8rem 0;
+    background: transparent;
+    transition: background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease,
+                backdrop-filter 0.3s ease;
+    border-bottom: 1px solid transparent;
+    z-index: 1030;
+}
+
+.main-nav.scrolled {
+    background: rgba(15, 23, 42, 0.93);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.8);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.45);
+}
+
+/* Brand */
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    background: #d3a86b;
+    color: #111827;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.brand-text {
+    display: inline-flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-line-1 {
+    font-size: 0.9rem;
+}
+
+.brand-line-2 {
+    font-size: 0.7rem;
+    text-transform: none;
+    letter-spacing: 0.08em;
+    color: #cbd5f5;
+}
+
+/* Links */
+.navbar-nav .nav-link {
+    font-weight: 500;
+    font-size: 0.92rem;
+    padding-inline: 0.9rem;
+    position: relative;
+    color: #e5e7eb;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffffff;
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0.9rem;
+    right: 0.9rem;
+    bottom: 0.15rem;
+    height: 2px;
+    border-radius: 999px;
+    background: #d3a86b;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.22s ease;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+    transform: scaleX(1);
+}
+
+/* CTA button */
+.btn-nav-cta {
+    border-radius: 999px;
+    padding: 0.45rem 1.4rem;
+    border: 1px solid #e5e7eb;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #111827;
+    background: #f9fafb;
+}
+
+.btn-nav-cta:hover {
+    background: #ffffff;
+    color: #111827;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.45);
+}
+
+/* Toggler & mobile menu */
+.navbar-toggler {
+    border-color: rgba(148, 163, 184, 0.7);
+    border-width: 1px;
+    padding: 0.3rem 0.5rem;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0.12rem rgba(211, 168, 107, 0.5);
+}
+
+@media (max-width: 991.98px) {
+    .main-nav {
+        background: rgba(15, 23, 42, 0.96);
+        backdrop-filter: blur(16px);
+        border-bottom: 1px solid rgba(148, 163, 184, 0.45);
+    }
+
+    .navbar-collapse {
+        background: rgba(15, 23, 42, 0.98);
+        margin-top: 0.6rem;
+        border-radius: 0.9rem;
+        padding: 0.6rem 0.4rem 0.8rem;
+        box-shadow: 0 18px 35px rgba(15, 23, 42, 0.85);
+    }
+
+    .navbar-nav .nav-link {
+        padding-block: 0.45rem;
+    }
+}
+
+/* HERO – NEW STYLE */
+.hero-section {
+    position: relative;
+    min-height: 90vh;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding-top: 6rem;
+    /* ⬇️ increase bottom padding so the meta bar doesn't cover next section */
+    padding-bottom: 7.5rem;
+    background-image:
+        linear-gradient(120deg, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.25)),
+        url("https://images.pexels.com/photos/1080696/pexels-photo-1080696.jpeg?auto=compress&cs=tinysrgb&w=1600");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.hero-inner {
+    max-width: 540px;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.82);
+    border: 1px solid rgba(148, 163, 184, 0.7);
+    font-size: 0.82rem;
+}
+
+.hero-badge span.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22c55e;
+}
+
+.hero-divider {
+    width: 52px;
+    height: 3px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent-color), #facc15);
+    margin: 1.1rem 0 1.3rem;
+}
+
+.hero-title {
+    font-size: clamp(2.4rem, 4vw, 3.4rem);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: 0.01em;
+}
+
+.hero-title span {
+    color: var(--accent-color);
+}
+
+.hero-subtitle {
+    font-size: 0.98rem;
+    max-width: 520px;
+    color: #e5e7eb;
+}
+
+.hero-stat {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.hero-stat-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #cbd5f5;
+}
+
+/* Right visual block */
+/* =========================================
+   HERO VISUAL (Right Side)
+========================================= */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Floating wrapper */
+.hero-main-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    border-radius: 1.4rem;
+    overflow: hidden;
+
+    /* Glass + shadow */
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
+    padding: 0.6rem;
+}
+
+/* Main image */
+.hero-main-image {
+    width: 100%;
+    height: 260px;
+    border-radius: 1rem;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.4s ease;
+}
+
+/* Hover */
+.hero-main-wrapper:hover .hero-main-image {
+    transform: scale(1.04);
+}
+
+/* Mini tag */
+.hero-mini-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: rgba(14, 18, 28, 0.85);
+    color: #e5e7eb;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.hero-mini-tag .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #48e08f;
+}
+
+/* Feature Pills under image */
+.hero-feature-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    justify-content: center;
+    padding: 0.6rem 1rem;
+    background: rgba(15, 23, 42, 0.75);
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.hero-feature-pills span {
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+    font-size: 0.75rem;
+    color: #e5e7eb;
+}
+
+ /* Bottom hero meta bar */
+.hero-meta-bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    /* ⬇️ lift it a little bit from the very bottom */
+    bottom: 2.2rem;
+    pointer-events: none;
+}
+
+.hero-meta-inner {
+    pointer-events: auto;
+    max-width: 960px;
+    margin: 0 auto;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.92);
+    border: 1px solid rgba(148, 163, 184, 0.6);
+    padding: 0.6rem 1.4rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #e5e7eb;
+}
+
+.hero-meta-inner strong {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: #e5e7eb;
+}
+
+.hero-meta-tags span {
+    margin-right: 0.4rem;
+    padding: 0.18rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.7);
+}
+
+.hero-meta-inner a {
+    color: var(--accent-color);
+    font-weight: 500;
+}
+
+.hero-meta-inner a:hover {
+    text-decoration: underline;
+}
+
+ @media (max-width: 991.98px) {
+    .hero-section {
+        padding-top: 5.5rem;
+        padding-bottom: 8rem; /* more room on tablets/phones */
+    }
+    .hero-visual {
+        margin: 2rem auto 0;
+    }
+    .hero-meta-inner {
+        border-radius: 1rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero-meta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.4rem;
+    }
+}
+
+
+
+        /* Sections */
+        section {
+            padding-top: 4.5rem;
+            padding-bottom: 4.5rem;
+        }
+
+        .section-header {
+            margin-bottom: 2rem;
+        }
+
+        .section-tag {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #6b7280;
+        }
+
+        .section-accent-bar {
+            width: 40px;
+            height: 3px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, var(--accent-color), rgba(211, 168, 107, 0.35));
+            margin-bottom: 0.7rem;
+        }
+
+        .section-title {
+            font-weight: 600;
+            font-size: 1.9rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .section-subtitle {
+            color: #6b7280;
+            max-width: 640px;
+        }
+
+        /* Specialties */
+        .specialties-section {
+            background-color: var(--light-bg);
+        }
+
+        .specialty-card {
+            border: none;
+            border-radius: 1.2rem;
+            padding: 1.6rem 1.5rem;
+            height: 100%;
+            background: #ffffff;
+            box-shadow: 0 12px 30px rgba(148, 163, 184, 0.28);
+            transform: translateY(0);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .specialty-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(148, 163, 184, 0.5);
+        }
+
+        .specialty-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 999px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--accent-soft);
+            color: var(--accent-color);
+            margin-bottom: 0.75rem;
+            font-size: 1.2rem;
+        }
+
+        .specialty-card h5 {
+            font-size: 1.05rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .specialty-card p {
+            font-size: 0.9rem;
+            color: #4b5563;
+        }
+
+        /* Process */
+        .process-wrapper {
+            border-radius: 1.5rem;
+            border: 1px solid #e5e7eb;
+            background: #ffffff;
+            padding: 2rem 1.8rem;
+        }
+
+        .process-step {
+            position: relative;
+            padding-left: 3.5rem;
+        }
+
+        .process-step::before {
+            content: attr(data-step);
+            position: absolute;
+            left: 0;
+            top: 0.1rem;
+            width: 2.4rem;
+            height: 2.4rem;
+            border-radius: 999px;
+            background: var(--primary-color);
+            color: #fff;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.55);
+        }
+
+        .process-step + .process-step {
+            margin-top: 1.5rem;
+            padding-top: 1.1rem;
+            border-top: 1px dashed #e5e7eb;
+        }
+
+        .process-step h5 {
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .process-step p {
+            font-size: 0.9rem;
+            color: #4b5563;
+            margin-bottom: 0;
+        }
+
+        /* Service Area */
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            border-radius: 999px;
+            border: 1px solid #d1d5db;
+            padding: 0.35rem 0.9rem;
+            font-size: 0.86rem;
+            margin: 0.25rem;
+            background: #fff;
+        }
+
+        /* Contact */
+        .contact-card {
+            border-radius: 1.3rem;
+            border: 1px solid #e5e7eb;
+            padding: 2rem;
+            box-shadow: 0 16px 35px rgba(148, 163, 184, 0.35);
+            background: #fff;
+        }
+
+        .contact-info-box {
+            border-radius: 1.3rem;
+            padding: 1.8rem;
+            background: radial-gradient(circle at top left, #111827, #020617);
+            color: #e5e7eb;
+            height: 100%;
+        }
+
+        .contact-info-box h5 {
+            color: #f9fafb;
+        }
+
+        .contact-info-box a {
+            color: #e5e7eb;
+        }
+
+        .contact-info-box a:hover {
+            color: var(--accent-color);
+        }
+
+        .form-control,
+        .form-select {
+            border-radius: 0.75rem;
+            border-color: #e5e7eb;
+            font-size: 0.92rem;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 0.15rem rgba(211, 168, 107, 0.25);
+        }
+
+     /* Light Footer */
+.site-footer-light {
+    background: #f4f5f7;
+    color: #374151;
+    border-top: 1px solid #e5e7eb;
+}
+
+.site-footer-light .footer-brand {
+    font-weight: 600;
+    font-size: 1.15rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #1f2937;
+}
+
+.site-footer-light .footer-heading {
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    color: #4b5563;
+    margin-bottom: 0.8rem;
+}
+
+.site-footer-light .footer-link {
+    color: #374151;
+    text-decoration: none;
+}
+
+.site-footer-light .footer-link:hover {
+    color: #d3a86b;
+    text-decoration: underline;
+}
+
+.site-footer-light .btn-outline-dark:hover {
+    background: #1f2937;
+    color: #fff;
+}
+
+.site-footer-light .btn-outline-secondary:hover {
+    background: #4b5563;
+    color: #fff;
+}
+
+
+
+        /* Small improvements */
+        @media (max-width: 991.98px) {
+            .hero-section {
+                padding-top: 5.5rem;
+            }
+            .hero-card {
+                margin-top: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark main-nav fixed-top">
+    <div class="container py-2">
+
+        <!-- Brand -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <span class="brand-mark me-2">SL</span>
+            <span class="brand-text">
+                <span class="brand-line-1">Fixture Co.</span>
+                <span class="brand-line-2">Custom Cabinetry</span>
+            </span>
+        </a>
+
+        <!-- Mobile toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav"
+                aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav align-items-lg-center me-lg-3">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#specialties">Specialties</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#process">Process</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#service-areas">Service Areas</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="projects.html">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="portfolio.html">Portfolio</a>
+                </li>
+
+                <li class="nav-item d-lg-none">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Desktop CTA -->
+            <a href="#contact" class="btn btn-nav-cta d-none d-lg-inline-flex">
+                Request a Consultation
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-section">
+    <div class="container position-relative">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+                <div class="hero-inner">
+                    <div class="hero-badge mb-3">
+                        <span class="dot"></span>
+                        Full-Service Custom Storage & Cabinetry
+                    </div>
+                    <div class="hero-divider"></div>
+                    <h1 class="hero-title mb-3">
+                        Handcrafted <span>Custom Cabinets</span> & Storage Solutions
+                    </h1>
+                    <p class="hero-subtitle mb-4">
+                        SL Fixture Co. has been the standard for quality custom cabinets, closets,
+                        kitchens, and commercial fixtures across Central Illinois for over
+                        five decades. If quality is your primary goal, you're in the right place.
+                    </p>
+
+                    <div class="d-flex align-items-center gap-4 mb-4">
+                        <div>
+                            <div class="hero-stat">50+ years</div>
+                            <div class="hero-stat-label">Of Craftsmanship</div>
+                        </div>
+                        <div>
+                            <div class="hero-stat">1000s</div>
+                            <div class="hero-stat-label">Projects Completed</div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#contact" class="btn btn-light btn-lg btn-pill-main">
+                            Schedule Your Consultation
+                        </a>
+                        <a href="projects.html" class="btn btn-outline-light btn-lg btn-pill-main">
+                            View Recent Projects
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+       <div class="col-lg-5 ms-lg-auto">
+    <div class="hero-visual">
+
+        <div class="hero-main-wrapper">
+            <div
+                class="hero-main-image"
+                style="background-image:url('https://images.pexels.com/photos/3637729/pexels-photo-3637729.jpeg?auto=compress&cs=tinysrgb&w=1200');">
+            </div>
+
+            <div class="hero-mini-tag">
+                <span class="dot"></span> Since 19XX • Central Illinois
+            </div>
+        </div>
+
+        <div class="hero-feature-pills">
+            <span>Kitchens</span>
+            <span>Closets</span>
+            <span>Home Offices</span>
+            <span>Commercial</span>
+        </div>
+
+    </div>
+</div>
+
+        </div>
+
+         
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container">
+        <div class="row g-4 align-items-center">
+            <div class="col-lg-6">
+                <div class="section-header">
+                    <div class="section-accent-bar"></div>
+                    <div class="section-tag">About Us</div>
+                    <h2 class="section-title">Where Craftsmanship Meets Lifestyle</h2>
+                    <p class="section-subtitle">
+                        For more than five decades, SL Fixture Co. has been the hallmark standard
+                        for handmade custom cabinets, custom closet design, show-stopping kitchens,
+                        and eye-catching commercial fixtures in Central Illinois.
+                    </p>
+                </div>
+                <p>
+                    Every project we build is completely custom — designed for your space,
+                    your style, and your needs. From boutique wine cellars to full kitchen
+                    remodels, we handle projects of all sizes with the same attention to
+                    detail and pride in craftsmanship.
+                </p>
+                <p>
+                    If you're looking for more than off-the-shelf storage and want something
+                    that feels like it came straight from the pages of a luxury design
+                    magazine, SL Fixture Co. is your partner.
+                </p>
+            </div>
+            <div class="col-lg-5 ms-lg-auto">
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-3 d-flex">
+                        <span class="me-3 text-success">✔</span>
+                        <div>
+                            <strong>Design • Build • Install</strong><br />
+                            All work is done in-house by our designers, woodworkers, and
+                            installation team.
+                        </div>
+                    </li>
+                    <li class="mb-3 d-flex">
+                        <span class="me-3 text-success">✔</span>
+                        <div>
+                            <strong>Premium Materials Only</strong><br />
+                            We carefully select woods, finishes, and hardware to ensure long-term
+                            performance and beauty.
+                        </div>
+                    </li>
+                    <li class="mb-3 d-flex">
+                        <span class="me-3 text-success">✔</span>
+                        <div>
+                            <strong>State-of-the-Art Facility</strong><br />
+                            Our advanced woodworking shop is supported by a climate-controlled
+                            finishing area for consistent, durable results.
+                        </div>
+                    </li>
+                    <li class="mb-3 d-flex">
+                        <span class="me-3 text-success">✔</span>
+                        <div>
+                            <strong>Central Illinois Focus</strong><br />
+                            Proudly serving Decatur, Champaign, Springfield, Bloomington, and
+                            surrounding areas.
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SPECIALTIES -->
+<section id="specialties" class="specialties-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <div class="section-accent-bar mx-auto"></div>
+            <div class="section-tag">What We Do</div>
+            <h2 class="section-title">Our Specialties</h2>
+            <p class="section-subtitle mx-auto">
+                From luxury kitchens to efficient garage storage, we design and build custom
+                solutions for every room in your home — and beyond.
+            </p>
+        </div>
+        <div class="row g-4">
+            <!-- 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="specialty-card">
+                    <div class="specialty-icon">K</div>
+                    <h5>Custom Kitchens</h5>
+                    <p class="mb-0">
+                        Fully custom cabinets, islands, pantries, and built-ins that transform
+                        your kitchen into the heart of your home.
+                    </p>
+                </div>
+            </div>
+            <!-- 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="specialty-card">
+                    <div class="specialty-icon">C</div>
+                    <h5>Custom Closets</h5>
+                    <p class="mb-0">
+                        Walk-in closets, reach-in systems, and wardrobe walls that maximize
+                        storage while looking incredible.
+                    </p>
+                </div>
+            </div>
+            <!-- 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="specialty-card">
+                    <div class="specialty-icon">B</div>
+                    <h5>Custom Bathrooms</h5>
+                    <p class="mb-0">
+                        Vanities, linen cabinets, and storage solutions tailored to your
+                        bathroom's layout and style.
+                    </p>
+                </div>
+            </div>
+            <!-- 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="specialty-card">
+                    <div class="specialty-icon">G</div>
+                    <h5>Garage Storage</h5>
+                    <p class="mb-0">
+                        Cabinets, workbenches, and wall systems that keep tools, gear, and
+                        seasonal items organized.
+                    </p>
+                </div>
+            </div>
+            <!-- 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="specialty-card">
+                    <div class="specialty-icon">O</div>
+                    <h5>Home Offices</h5>
+                    <p class="mb-0">
+                        Built-in desks, shelving, and file storage designed to make working
+                        from home more productive and beautiful.
+                    </p>
+                </div>
+            </div>
+            <!-- 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="specialty-card">
+                    <div class="specialty-icon">W</div>
+                    <h5>Wine Cellars & Bars</h5>
+                    <p class="mb-0">
+                        Custom wine storage, bars, and entertainment areas that are as
+                        functional as they are stunning.
+                    </p>
+                </div>
+            </div>
+            <!-- 7 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="specialty-card">
+                    <div class="specialty-icon">F</div>
+                    <h5>Fireplace Mantels & Built-Ins</h5>
+                    <p class="mb-0">
+                        Custom mantels, media walls, and built-ins that anchor your living
+                        room or family room.
+                    </p>
+                </div>
+            </div>
+            <!-- 8 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="specialty-card">
+                    <div class="specialty-icon">L</div>
+                    <h5>Libraries & Bookcases</h5>
+                    <p class="mb-0">
+                        Floor-to-ceiling shelving, library walls, and reading nooks for
+                        book lovers and collectors.
+                    </p>
+                </div>
+            </div>
+            <!-- 9 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="specialty-card">
+                    <div class="specialty-icon">+</div>
+                    <h5>Commercial Fixtures</h5>
+                    <p class="mb-0">
+                        Retail, office, and hospitality millwork — reception desks, displays,
+                        storage and more, all custom-made.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="section-header">
+                    <div class="section-accent-bar"></div>
+                    <div class="section-tag">How It Works</div>
+                    <h2 class="section-title">Our Process</h2>
+                    <p class="section-subtitle">
+                        From the first conversation to the final reveal, we follow a proven,
+                        collaborative process to turn your ideas into a finished space.
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="process-wrapper">
+                    <div class="process-step" data-step="1">
+                        <h5>Consultation & Discovery</h5>
+                        <p>
+                            We start with a one-on-one consultation to understand your space,
+                            your needs, and your design vision. We’ll discuss styles, storage
+                            goals, and budget.
+                        </p>
+                    </div>
+                    <div class="process-step" data-step="2">
+                        <h5>3D Design & Approval</h5>
+                        <p>
+                            Our designers create a virtual 3D rendering of your project so you
+                            can see it from every angle. Once you approve the layout, we help
+                            you select finishes and hardware.
+                        </p>
+                    </div>
+                    <div class="process-step" data-step="3">
+                        <h5>Material Selection & Scheduling</h5>
+                        <p>
+                            We hand-select the materials for your project to ensure quality and
+                            durability. Your project is then scheduled for production and
+                            installation.
+                        </p>
+                    </div>
+                    <div class="process-step" data-step="4">
+                        <h5>Precision Craftsmanship</h5>
+                        <p>
+                            Your approved drawings move to our skilled woodworking artisans.
+                            Every component is carefully cut, assembled, and checked in our
+                            state-of-the-art woodworking facility.
+                        </p>
+                    </div>
+                    <div class="process-step" data-step="5">
+                        <h5>Finishing & Quality Check</h5>
+                        <p>
+                            Assemblies move into our climate and air-controlled finishing area
+                            where they receive their final stain, paint, or coating. Each piece
+                            is meticulously inspected.
+                        </p>
+                    </div>
+                    <div class="process-step" data-step="6">
+                        <h5>Professional Installation</h5>
+                        <p>
+                            Our installation team brings everything together in your home or
+                            business. Your finished project is installed to look like it belongs
+                            in a luxury design magazine.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICE AREAS -->
+<section id="service-areas" class="specialties-section">
+    <div class="container text-center">
+        <div class="section-accent-bar mx-auto"></div>
+        <div class="section-tag">Service Areas</div>
+        <h2 class="section-title">Proudly Serving Central Illinois</h2>
+        <p class="section-subtitle mx-auto mb-4">
+            SL Fixture Co. provides custom cabinetry and storage solutions across the region.
+        </p>
+        <div class="mb-3">
+            <span class="pill">Decatur, IL</span>
+            <span class="pill">Champaign, IL</span>
+            <span class="pill">Springfield, IL</span>
+            <span class="pill">Bloomington, IL</span>
+            <span class="pill">Surrounding Communities</span>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="contact-info-box">
+                    <h5 class="mb-3">Ready to Start Your Project?</h5>
+                    <p>
+                        Tell us about your space, your ideas, and your timeline. Our team
+                        will reach out to schedule a consultation and help you take the next
+                        step toward your new custom project.
+                    </p>
+                    <div class="mt-3">
+                        <p class="mb-1 text-uppercase small text-gray-400">
+                            Phone
+                        </p>
+                        <p class="mb-3">
+                            <!-- TODO: Replace with real phone -->
+                            <a href="tel:(217) 423-9907">(217) 423-9907</a>
+                        </p>
+
+                        <p class="mb-1 text-uppercase small text-gray-400">
+                            Email
+                        </p>
+                        <p class="mb-3">
+                            <!-- TODO: Replace with real email -->
+                            <a href="mailto:matt@slfixtureco.com">matt@slfixtureco.com</a>
+ 
+                        </p>
+                           <p class="mb-3">
+                            <!-- TODO: Replace with real email -->
+                            <a href="mailto:robin@slfixtureco.com">robin@slfixtureco.com</a>
+ 
+                        </p>
+
+                        <p class="mb-1 text-uppercase small text-gray-400">
+                            Showroom / Shop
+                        </p>
+                        <p class="mb-0">
+                            <!-- TODO: Replace with real address -->
+                             2222 E Logan Street, Decatur, IL 62526
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="contact-card">
+                    <h4 class="mb-3">Request a Consultation</h4>
+                    <p class="text-muted mb-4">
+                        Fill out the form below and our team will contact you to discuss
+                        your project and schedule a time to meet.
+                    </p>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Name</label>
+                                <input type="text" class="form-control" placeholder="Your full name" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" placeholder="you@example.com" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" class="form-control" placeholder="(123) 456-7890" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Project Type</label>
+                                <select class="form-select">
+                                    <option selected disabled>Select an option</option>
+                                    <option>Custom Kitchen</option>
+                                    <option>Custom Closet</option>
+                                    <option>Bathroom</option>
+                                    <option>Garage Storage</option>
+                                    <option>Home Office</option>
+                                    <option>Wine Cellar / Bar</option>
+                                    <option>Commercial Project</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Tell us about your project</label>
+                                <textarea
+                                    class="form-control"
+                                    rows="4"
+                                    placeholder="Share details about your space, style, and goals..."
+                                ></textarea>
+                            </div>
+                            <div class="col-12 d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+                                <small class="text-muted">
+                                    We respect your time and privacy. Your information will remain confidential.
+                                </small>
+                                <button type="submit" class="btn btn-dark btn-pill-main">
+                                    Submit Request
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <!-- FOOTER -->
+<footer class="site-footer-light">
+    <div class="container py-5">
+        <div class="row g-4">
+
+            <!-- Brand -->
+            <div class="col-md-4">
+                <h5 class="footer-brand mb-2">SL Fixture Co.</h5>
+                <p class="small text-muted mb-2">
+                    Custom cabinets, closets, and storage solutions crafted in Central Illinois.
+                </p>
+                <p class="small mb-0 text-muted">
+                    © <span id="year"></span> SL Fixture Co. All rights reserved.
+                </p>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4">
+                <h6 class="footer-heading">Contact Info</h6>
+                <ul class="list-unstyled small mb-0">
+                    <li class="mb-1"><strong>Phone:</strong> <a href="tel:12174239907" class="footer-link">(217) 423-9907</a></li>
+
+                    <li class="mb-1 mt-2"><strong>Email:</strong></li>
+                    <li class="mb-1"><a href="mailto:matt@slfixtureco.com" class="footer-link">matt@slfixtureco.com</a></li>
+                    <li><a href="mailto:robin@slfixtureco.com" class="footer-link">robin@slfixtureco.com</a></li>
+
+                    <li class="mt-3 small text-muted">
+                        Monday – Friday: 8:00 AM – 5:00 PM
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Location -->
+            <div class="col-md-4">
+                <h6 class="footer-heading">Our Location</h6>
+                <p class="small mb-2">
+                    2222 E Logan Street<br>
+                    Decatur, IL 62526
+                </p>
+
+                <p class="small text-muted mb-3">
+                    Serving Decatur, Champaign, Springfield, Bloomington & more.
+                </p>
+
+                <a href="index.html#contact" class="btn btn-sm btn-outline-dark rounded-pill me-2 mb-2">
+                    Request Consultation
+                </a>
+                <a href="projects.html" class="btn btn-sm btn-outline-secondary rounded-pill mb-2">
+                    View Projects
+                </a>
+            </div>
+
+        </div>
+
+        <div class="mt-4 pt-3 border-top d-flex flex-column flex-md-row justify-content-between align-items-center small text-muted gap-2">
+            <div>Quality Craftsmanship • Professional Installation</div>
+            <div>Website by <a class="footer-link" href="kingtech.net"> King Tech, INC</a></div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    // dynamic year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // navbar scroll behavior
+    const nav = document.querySelector(".navbar");
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 40) {
+            nav.classList.add("scrolled");
+        } else {
+            nav.classList.remove("scrolled");
+        }
+    });
+</script>
+</body>
+</html>

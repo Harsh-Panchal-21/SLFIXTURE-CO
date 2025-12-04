@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Projects & Case Studies | SL Fixture Co.</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+
+    <style>
+        :root {
+            --primary-color: #1c2430;
+            --accent-color: #d3a86b;
+            --light-bg: #f4f5f7;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            background: #f8fafc;
+            color: #111827;
+        }
+
+        /* ============================
+           NAVBAR – same style as index
+        ============================ */
+
+        .main-nav {
+            padding: 0.8rem 0;
+            background: transparent;
+            transition:
+                background 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease,
+                backdrop-filter 0.3s ease;
+            border-bottom: 1px solid transparent;
+            z-index: 1030;
+        }
+
+        .main-nav.scrolled {
+            background: rgba(15, 23, 42, 0.93);
+            backdrop-filter: blur(16px);
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.8);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.45);
+        }
+
+        .navbar-brand {
+            font-weight: 600;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .brand-mark {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 999px;
+            background: var(--accent-color);
+            color: #111827;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .brand-text {
+            display: inline-flex;
+            flex-direction: column;
+            line-height: 1.1;
+            margin-left: 0.35rem;
+        }
+
+        .brand-line-1 {
+            font-size: 0.9rem;
+        }
+
+        .brand-line-2 {
+            font-size: 0.7rem;
+            text-transform: none;
+            letter-spacing: 0.08em;
+            color: #cbd5f5;
+        }
+
+        .navbar-nav .nav-link {
+            font-weight: 500;
+            font-size: 0.92rem;
+            padding-inline: 0.9rem;
+            position: relative;
+            color: #e5e7eb;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #ffffff;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0.9rem;
+            right: 0.9rem;
+            bottom: 0.15rem;
+            height: 2px;
+            border-radius: 999px;
+            background: var(--accent-color);
+            transform: scaleX(0);
+            transform-origin: center;
+            transition: transform 0.22s ease;
+        }
+
+        .navbar-nav .nav-link:hover::after,
+        .navbar-nav .nav-link.active::after {
+            transform: scaleX(1);
+        }
+
+        .btn-nav-cta {
+            border-radius: 999px;
+            padding: 0.45rem 1.4rem;
+            border: 1px solid #e5e7eb;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #111827;
+            background: #f9fafb;
+        }
+
+        .btn-nav-cta:hover {
+            background: #ffffff;
+            color: #111827;
+            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.45);
+        }
+
+        .navbar-toggler {
+            border-color: rgba(148, 163, 184, 0.7);
+            border-width: 1px;
+            padding: 0.3rem 0.5rem;
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: 0 0 0 0.12rem rgba(211, 168, 107, 0.5);
+        }
+
+        @media (max-width: 991.98px) {
+            .main-nav {
+                background: rgba(15, 23, 42, 0.96);
+                backdrop-filter: blur(16px);
+                border-bottom: 1px solid rgba(148, 163, 184, 0.45);
+            }
+
+            .navbar-collapse {
+                background: rgba(15, 23, 42, 0.98);
+                margin-top: 0.6rem;
+                border-radius: 0.9rem;
+                padding: 0.6rem 0.4rem 0.8rem;
+                box-shadow: 0 18px 35px rgba(15, 23, 42, 0.85);
+            }
+
+            .navbar-nav .nav-link {
+                padding-block: 0.45rem;
+            }
+        }
+
+        /* ============================
+           HERO – Projects
+        ============================ */
+
+        .projects-hero {
+            position: relative;
+            color: #fff;
+            padding: 7rem 0 4.5rem;
+            background-image:
+                linear-gradient(120deg, rgba(15,23,42,0.94), rgba(15,23,42,0.4)),
+                url("https://images.pexels.com/photos/1080696/pexels-photo-1080696.jpeg?auto=compress&cs=tinysrgb&w=1600");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .projects-hero .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.35rem 0.9rem;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            font-size: 0.82rem;
+        }
+
+        .projects-hero .hero-badge .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #22c55e;
+        }
+
+        .projects-hero h1 {
+            font-size: clamp(2.4rem, 4vw, 3.1rem);
+            font-weight: 700;
+            margin-top: 1rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .projects-hero p {
+            max-width: 650px;
+            color: #d1d5db;
+            font-size: 0.98rem;
+        }
+
+        .projects-hero small {
+            color: #9ca3af;
+            font-size: 0.8rem;
+        }
+
+        .projects-hero-stats {
+            background: rgba(15,23,42,0.9);
+            border-radius: 1.1rem;
+            padding: 1.2rem 1.4rem;
+            border: 1px solid rgba(148,163,184,0.6);
+            backdrop-filter: blur(10px);
+        }
+
+        .projects-hero-stat-label {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: #9ca3af;
+        }
+
+        .projects-hero-stat-value {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        @media (max-width: 991.98px) {
+            .projects-hero {
+                padding-top: 6.3rem;
+                padding-bottom: 4rem;
+            }
+
+            .projects-hero-stats {
+                margin-top: 1.7rem;
+            }
+        }
+
+        /* ============================
+           FILTER BAR
+        ============================ */
+
+        .filter-bar {
+            background: #ffffff;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .filter-bar .btn {
+            border-radius: 999px;
+            margin: 0.25rem;
+        }
+
+        /* ============================
+           PROJECT CARDS
+        ============================ */
+
+        .projects-section {
+            padding: 3.5rem 0;
+        }
+        .project-card {
+            border-radius: 1.1rem;
+            overflow: hidden;
+            border: none;
+            box-shadow: 0 18px 35px rgba(148, 163, 184, 0.26);
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .project-image {
+            height: 220px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .project-tag {
+            position: absolute;
+            left: 1rem;
+            bottom: 1rem;
+            padding: 0.25rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(0, 0, 0, 0.65);
+            color: #f9fafb;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+        .project-body {
+            padding: 1.5rem 1.5rem 1.3rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .project-meta {
+            font-size: 0.8rem;
+            color: #6b7280;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+        }
+        .project-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin: 0.35rem 0 0.4rem;
+        }
+        .project-summary {
+            font-size: 0.95rem;
+            color: #4b5563;
+        }
+        .project-features {
+            font-size: 0.85rem;
+            color: #6b7280;
+            margin-top: 0.6rem;
+        }
+        .project-features span {
+            display: inline-flex;
+            background: #f3f4f6;
+            border-radius: 999px;
+            padding: 0.2rem 0.7rem;
+            margin-right: 0.3rem;
+            margin-bottom: 0.3rem;
+        }
+        .project-footer {
+            padding: 0 1.5rem 1.3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .project-footer small {
+            color: #9ca3af;
+            font-size: 0.8rem;
+        }
+
+        /* MODAL */
+        .modal-header {
+            border-bottom: none;
+        }
+        .modal-title {
+            font-weight: 600;
+        }
+        .modal-body img {
+            border-radius: 0.75rem;
+        }
+        .modal-body ul {
+            padding-left: 1.2rem;
+        }
+
+         /* Light Footer */
+.site-footer-light {
+    background: #f4f5f7;
+    color: #374151;
+    border-top: 1px solid #e5e7eb;
+}
+
+.site-footer-light .footer-brand {
+    font-weight: 600;
+    font-size: 1.15rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #1f2937;
+}
+
+.site-footer-light .footer-heading {
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    color: #4b5563;
+    margin-bottom: 0.8rem;
+}
+
+.site-footer-light .footer-link {
+    color: #374151;
+    text-decoration: none;
+}
+
+.site-footer-light .footer-link:hover {
+    color: #d3a86b;
+    text-decoration: underline;
+}
+
+.site-footer-light .btn-outline-dark:hover {
+    background: #1f2937;
+    color: #fff;
+}
+
+.site-footer-light .btn-outline-secondary:hover {
+    background: #4b5563;
+    color: #fff;
+}
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR (Projects) -->
+<nav class="navbar navbar-expand-lg navbar-dark main-nav fixed-top">
+    <div class="container py-2">
+
+        <!-- Brand -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <span class="brand-mark">SL</span>
+            <span class="brand-text">
+                <span class="brand-line-1">Fixture Co.</span>
+                <span class="brand-line-2">Custom Cabinetry</span>
+            </span>
+        </a>
+
+        <!-- Mobile toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav"
+                aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav align-items-lg-center me-lg-3">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#specialties">Specialties</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#process">Process</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#service-areas">Service Areas</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="projects.html">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="portfolio.html">Portfolio</a>
+                </li>
+
+                <li class="nav-item d-lg-none">
+                    <a class="nav-link" href="index.html#contact">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Desktop CTA -->
+            <a href="index.html#contact" class="btn btn-nav-cta d-none d-lg-inline-flex">
+                Request a Consultation
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="projects-hero">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+                <div class="hero-badge mb-3">
+                    <span class="dot"></span>
+                    Selected Work • Kitchens • Closets • Commercial
+                </div>
+                <h1>Projects & Case Studies</h1>
+                <p class="mt-2">
+                    A curated look at our custom kitchens, closets, home offices, and commercial
+                    environments across Decatur, Champaign, Springfield, Bloomington, and beyond.
+                </p>
+                <small>Every project shown here was designed, built, and installed by the SL Fixture Co. team.</small>
+            </div>
+            <div class="col-lg-5">
+                <div class="projects-hero-stats">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="projects-hero-stat-label">Completed Projects</div>
+                            <div class="projects-hero-stat-value">1000+</div>
+                        </div>
+                        <div class="col-6">
+                            <div class="projects-hero-stat-label">Years in Craft</div>
+                            <div class="projects-hero-stat-value">50+</div>
+                        </div>
+                        <div class="col-12 mt-2">
+                            <div class="projects-hero-stat-label mb-1">Project Types</div>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge rounded-pill text-bg-light text-dark">Custom Kitchens</span>
+                                <span class="badge rounded-pill text-bg-light text-dark">Closets</span>
+                                <span class="badge rounded-pill text-bg-light text-dark">Home Offices</span>
+                                <span class="badge rounded-pill text-bg-light text-dark">Commercial Millwork</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FILTER BAR -->
+<section class="filter-bar py-3">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <div>
+            <strong>Filter by project type:</strong>
+        </div>
+        <div>
+            <button class="btn btn-dark btn-sm" onclick="filterProjects('all')">All</button>
+            <button class="btn btn-outline-dark btn-sm" onclick="filterProjects('residential')">Residential</button>
+            <button class="btn btn-outline-dark btn-sm" onclick="filterProjects('kitchen')">Kitchens</button>
+            <button class="btn btn-outline-dark btn-sm" onclick="filterProjects('closet')">Closets</button>
+            <button class="btn btn-outline-dark btn-sm" onclick="filterProjects('office')">Home Offices</button>
+            <button class="btn btn-outline-dark btn-sm" onclick="filterProjects('commercial')">Commercial</button>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS GRID -->
+<section class="projects-section">
+    <div class="container">
+        <div class="row g-4" id="projectsGrid">
+
+            <!-- PROJECT 1: Luxury Kitchen -->
+            <div class="col-md-6 col-lg-4 project-card-wrap residential kitchen">
+                <div class="project-card">
+                    <div
+                        class="project-image"
+                        style="background-image:url('https://images.pexels.com/photos/1080696/pexels-photo-1080696.jpeg?auto=compress&cs=tinysrgb&w=800');"
+                    >
+                        <div class="project-tag">Custom Kitchen</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            Springfield, IL • Residential
+                        </div>
+                        <h3 class="project-title">Prairie View Luxury Kitchen</h3>
+                        <p class="project-summary">
+                            Full custom kitchen remodel with floor-to-ceiling cabinets, integrated appliances,
+                            oversized island, and hidden pantry storage.
+                        </p>
+                        <div class="project-features">
+                            <span>Inset Cabinetry</span>
+                            <span>Quartz Countertops</span>
+                            <span>Soft-Close Hardware</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <small>Completed: 2024</small>
+                        <button
+                            class="btn btn-sm btn-outline-dark rounded-pill"
+                            data-bs-toggle="modal"
+                            data-bs-target="#project1Modal"
+                        >
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 2: Walk-In Closet -->
+            <div class="col-md-6 col-lg-4 project-card-wrap residential closet">
+                <div class="project-card">
+                    <div
+                        class="project-image"
+                        style="background-image:url('https://images.pexels.com/photos/7214460/pexels-photo-7214460.jpeg?auto=compress&cs=tinysrgb&w=800');"
+                    >
+                        <div class="project-tag">Custom Closet</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            Champaign, IL • Residential
+                        </div>
+                        <h3 class="project-title">Master Suite Walk-In Closet</h3>
+                        <p class="project-summary">
+                            Highly organized walk-in with double hanging, dedicated shoe walls, island drawers,
+                            and integrated lighting for a boutique feel.
+                        </p>
+                        <div class="project-features">
+                            <span>LED Lighting</span>
+                            <span>Jewelry Drawers</span>
+                            <span>Shoe Display</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <small>Completed: 2023</small>
+                        <button
+                            class="btn btn-sm btn-outline-dark rounded-pill"
+                            data-bs-toggle="modal"
+                            data-bs-target="#project2Modal"
+                        >
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 3: Home Office -->
+            <div class="col-md-6 col-lg-4 project-card-wrap residential office">
+                <div class="project-card">
+                    <div
+                        class="project-image"
+                        style="background-image:url('https://media.angi.com/s3fs-public/home-office-built-cabinets-bookshelves-875137044%20(1).jpeg');"
+                    >
+                        <div class="project-tag">Home Office</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            Decatur, IL • Residential
+                        </div>
+                        <h3 class="project-title">Built-In Home Office Wall</h3>
+                        <p class="project-summary">
+                            Custom office wall with integrated desk, storage towers, floating shelves, and
+                            concealed cable management for a clean workspace.
+                        </p>
+                        <div class="project-features">
+                            <span>File Storage</span>
+                            <span>Floating Shelves</span>
+                            <span>Integrated Lighting</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <small>Completed: 2022</small>
+                        <button
+                            class="btn btn-sm btn-outline-dark rounded-pill"
+                            data-bs-toggle="modal"
+                            data-bs-target="#project3Modal"
+                        >
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 4: Bathroom Cabinets -->
+            <div class="col-md-6 col-lg-4 project-card-wrap residential">
+                <div class="project-card">
+                    <div
+                        class="project-image"
+                        style="background-image:url('https://images.pexels.com/photos/3637836/pexels-photo-3637836.jpeg?auto=compress&cs=tinysrgb&w=800');"
+                    >
+                        <div class="project-tag">Bathroom</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            Bloomington, IL • Residential
+                        </div>
+                        <h3 class="project-title">Spa-Inspired Bathroom Vanity</h3>
+                        <p class="project-summary">
+                            Double-sink vanity with tall linen storage, integrated hampers, and custom medicine
+                            cabinets for a spa-like retreat.
+                        </p>
+                        <div class="project-features">
+                            <span>Soft-Close Drawers</span>
+                            <span>Tall Linen Storage</span>
+                            <span>Built-In Mirrors</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <small>Completed: 2023</small>
+                        <button
+                            class="btn btn-sm btn-outline-dark rounded-pill"
+                            data-bs-toggle="modal"
+                            data-bs-target="#project4Modal"
+                        >
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 5: Garage Storage -->
+            <div class="col-md-6 col-lg-4 project-card-wrap residential">
+                <div class="project-card">
+                    <div
+                        class="project-image"
+                        style="background-image:url('https://trusscore.com/content/images/blog/garage-storage-solutions/garage-storage-solutions-bike-sports-b-650x450.jpg');"
+                    >
+                        <div class="project-tag">Garage Storage</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            Springfield, IL • Residential
+                        </div>
+                        <h3 class="project-title">Garage Wall & Gear Storage</h3>
+                        <p class="project-summary">
+                            Full-height cabinets, workbench area, and wall systems to keep tools, sports gear,
+                            and seasonal items organized.
+                        </p>
+                        <div class="project-features">
+                            <span>Durable Finishes</span>
+                            <span>Workbench</span>
+                            <span>Slat Wall System</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <small>Completed: 2022</small>
+                        <button
+                            class="btn btn-sm btn-outline-dark rounded-pill"
+                            data-bs-toggle="modal"
+                            data-bs-target="#project5Modal"
+                        >
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 6: Commercial Reception -->
+            <div class="col-md-6 col-lg-4 project-card-wrap commercial">
+                <div class="project-card">
+                    <div
+                        class="project-image"
+                        style="background-image:url('https://nebula.wsimg.com/d18cabc7f3fcb4a01f4ee2ecc9d9d029?AccessKeyId=4349DF5E7CDE0E66E198&disposition=0&alloworigin=1');"
+                    >
+                        <div class="project-tag">Commercial</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            Decatur, IL • Commercial
+                        </div>
+                        <h3 class="project-title">Corporate Reception & Millwork</h3>
+                        <p class="project-summary">
+                            Custom reception desk, wall paneling, and built-in storage for a corporate office
+                            lobby designed to impress visitors.
+                        </p>
+                        <div class="project-features">
+                            <span>Reception Desk</span>
+                            <span>Wall Paneling</span>
+                            <span>Storage Integration</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <small>Completed: 2023</small>
+                        <button
+                            class="btn btn-sm btn-outline-dark rounded-pill"
+                            data-bs-toggle="modal"
+                            data-bs-target="#project6Modal"
+                        >
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CTA under grid -->
+        <div class="text-center mt-5">
+            <h4>Have a project in mind?</h4>
+            <p class="text-muted mb-3">
+                Whether it’s a single room or a full home or commercial build-out, our team is ready to help.
+            </p>
+            <a href="index.html#contact" class="btn btn-dark rounded-pill px-4">
+                Request a Consultation
+            </a>
+        </div>
+    </div>
+</section>
+
+ <!-- FOOTER -->
+<footer class="site-footer-light">
+    <div class="container py-5">
+        <div class="row g-4">
+
+            <!-- Brand -->
+            <div class="col-md-4">
+                <h5 class="footer-brand mb-2">SL Fixture Co.</h5>
+                <p class="small text-muted mb-2">
+                    Custom cabinets, closets, and storage solutions crafted in Central Illinois.
+                </p>
+                <p class="small mb-0 text-muted">
+                    © <span id="year"></span> SL Fixture Co. All rights reserved.
+                </p>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4">
+                <h6 class="footer-heading">Contact Info</h6>
+                <ul class="list-unstyled small mb-0">
+                    <li class="mb-1"><strong>Phone:</strong> <a href="tel:12174239907" class="footer-link">(217) 423-9907</a></li>
+
+                    <li class="mb-1 mt-2"><strong>Email:</strong></li>
+                    <li class="mb-1"><a href="mailto:matt@slfixtureco.com" class="footer-link">matt@slfixtureco.com</a></li>
+                    <li><a href="mailto:robin@slfixtureco.com" class="footer-link">robin@slfixtureco.com</a></li>
+
+                    <li class="mt-3 small text-muted">
+                        Monday – Friday: 8:00 AM – 5:00 PM
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Location -->
+            <div class="col-md-4">
+                <h6 class="footer-heading">Our Location</h6>
+                <p class="small mb-2">
+                    2222 E Logan Street<br>
+                    Decatur, IL 62526
+                </p>
+
+                <p class="small text-muted mb-3">
+                    Serving Decatur, Champaign, Springfield, Bloomington & more.
+                </p>
+
+                <a href="index.html#contact" class="btn btn-sm btn-outline-dark rounded-pill me-2 mb-2">
+                    Request Consultation
+                </a>
+                <a href="projects.html" class="btn btn-sm btn-outline-secondary rounded-pill mb-2">
+                    View Projects
+                </a>
+            </div>
+
+        </div>
+
+        <div class="mt-4 pt-3 border-top d-flex flex-column flex-md-row justify-content-between align-items-center small text-muted gap-2">
+            <div>Quality Craftsmanship • Professional Installation</div>
+            <div>Website by <a class="footer-link" href="kingtech.net"> King Tech, INC</a></div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- MODALS (same as you had before) -->
+<!-- Project 1 Modal -->
+<div class="modal fade" id="project1Modal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Prairie View Luxury Kitchen — Springfield, IL</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <img
+                    src="https://images.pexels.com/photos/1080696/pexels-photo-1080696.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                    class="img-fluid mb-3"
+                    alt=""
+                />
+                <p>
+                    This full-kitchen transformation features custom inset cabinetry, an oversized island with
+                    seating, integrated appliances, and a hidden walk-in pantry. Warm finishes and subtle lighting
+                    create a welcoming, functional space for everyday living and entertaining.
+                </p>
+                <ul>
+                    <li>Custom-built cabinets with soft-close doors and drawers</li>
+                    <li>Quartz countertops with waterfall edge on the island</li>
+                    <li>Integrated trash/recycle pull-outs and custom spice storage</li>
+                    <li>Under-cabinet and in-cabinet LED lighting</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <small class="me-auto text-muted">Type: Residential • Category: Custom Kitchen</small>
+                <a href="index.html#contact" class="btn btn-dark btn-sm rounded-pill">Start a Kitchen Project</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Project 2 Modal -->
+<div class="modal fade" id="project2Modal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Master Suite Walk-In Closet — Champaign, IL</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <img
+                    src="https://images.pexels.com/photos/7214460/pexels-photo-7214460.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                    class="img-fluid mb-3"
+                    alt=""
+                />
+                <p>
+                    Designed to feel like a boutique dressing room, this walk-in closet includes double hanging
+                    sections, dedicated shoe walls, and a central island with drawers. Integrated lighting and glass
+                    doors showcase the client’s wardrobe in style.
+                </p>
+                <ul>
+                    <li>Custom shelving for shoes, handbags, and folded items</li>
+                    <li>Dedicated jewelry drawers with soft-lined compartments</li>
+                    <li>Full-length mirror integration and accent lighting</li>
+                    <li>Optimized layout to maximize every inch of space</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <small class="me-auto text-muted">Type: Residential • Category: Custom Closet</small>
+                <a href="index.html#contact" class="btn btn-dark btn-sm rounded-pill">Start a Closet Project</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Project 3 Modal -->
+<div class="modal fade" id="project3Modal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Built-In Home Office Wall — Decatur, IL</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <img
+                    src="https://images.pexels.com/photos/3637727/pexels-photo-3637727.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                    class="img-fluid mb-3"
+                    alt=""
+                />
+                <p>
+                    This home office is built for productivity and aesthetics. A full wall of cabinetry includes a
+                    wide desk, storage towers, floating display shelves, and integrated lighting and power access.
+                </p>
+                <ul>
+                    <li>Customized desk height and depth for ergonomic comfort</li>
+                    <li>Concealed cable management and built-in power access</li>
+                    <li>Closed storage for files, supplies, and equipment</li>
+                    <li>Open display shelves for books and decor items</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <small class="me-auto text-muted">Type: Residential • Category: Home Office</small>
+                <a href="index.html#contact" class="btn btn-dark btn-sm rounded-pill">Start an Office Project</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Project 4 Modal -->
+<div class="modal fade" id="project4Modal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Spa-Inspired Bathroom Vanity — Bloomington, IL</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <img
+                    src="https://images.pexels.com/photos/3637836/pexels-photo-3637836.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                    class="img-fluid mb-3"
+                    alt=""
+                />
+                <p>
+                    A spa-like bathroom with a custom double vanity, tall linen storage cabinet, and built-in
+                    mirrors with hidden storage. The design balances clean lines with warm, natural tones.
+                </p>
+                <ul>
+                    <li>Custom vanity cabinetry with full-extension drawers</li>
+                    <li>Tall linen unit with adjustable shelves and hidden hampers</li>
+                    <li>Integrated mirrors with hidden storage behind</li>
+                    <li>Moisture-resistant finishes for long-term durability</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <small class="me-auto text-muted">Type: Residential • Category: Bathroom</small>
+                <a href="index.html#contact" class="btn btn-dark btn-sm rounded-pill">Start a Bathroom Project</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Project 5 Modal -->
+<div class="modal fade" id="project5Modal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Garage Wall & Gear Storage — Springfield, IL</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <img
+                    src="https://images.pexels.com/photos/6498573/pexels-photo-6498573.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                    class="img-fluid mb-3"
+                    alt=""
+                />
+                <p>
+                    This garage system combines full-height cabinets, a durable workbench, and slat wall gear
+                    storage. Everything has a dedicated place, turning a cluttered garage into a clean, functional
+                    space.
+                </p>
+                <ul>
+                    <li>Heavy-duty cabinet construction with easy-clean finishes</li>
+                    <li>Custom workbench with integrated drawers</li>
+                    <li>Slat wall and hooks for sports gear and tools</li>
+                    <li>Overhead storage options for seasonal items</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <small class="me-auto text-muted">Type: Residential • Category: Garage Storage</small>
+                <a href="index.html#contact" class="btn btn-dark btn-sm rounded-pill">Start a Garage Project</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Project 6 Modal -->
+<div class="modal fade" id="project6Modal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Corporate Reception & Millwork — Decatur, IL</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <img
+                    src="https://images.pexels.com/photos/37347/office-sitting-room-executive-sitting-room.jpg?auto=compress&cs=tinysrgb&w=1200"
+                    class="img-fluid mb-3"
+                    alt=""
+                />
+                <p>
+                    A front-of-house transformation for a corporate client, including a custom reception desk,
+                    wall panels, and integrated storage. The millwork is designed to match the company’s brand and
+                    create a strong first impression.
+                </p>
+                <ul>
+                    <li>Custom reception desk with built-in storage and power</li>
+                    <li>Decorative wall paneling with integrated lighting</li>
+                    <li>Storage solutions for files, materials, and supplies</li>
+                    <li>Durable finishes suited to high-traffic environments</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <small class="me-auto text-muted">Type: Commercial • Category: Reception / Office</small>
+                <a href="index.html#contact" class="btn btn-dark btn-sm rounded-pill">Discuss a Commercial Project</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function filterProjects(category) {
+        const cards = document.querySelectorAll(".project-card-wrap");
+        cards.forEach(card => {
+            if (category === "all") {
+                card.style.display = "block";
+            } else {
+                card.style.display = card.classList.contains(category) ? "block" : "none";
+            }
+        });
+    }
+
+    // navbar scroll behavior
+    const nav = document.querySelector(".main-nav");
+    if (nav) {
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 40) {
+                nav.classList.add("scrolled");
+            } else {
+                nav.classList.remove("scrolled");
+            }
+        });
+    }
+</script>
+</body>
+</html>
